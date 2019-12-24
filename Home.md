@@ -3,3 +3,4 @@
 * 召回率(Recall)：预测为正确的正例样本数/正例样本数
 * 精准率（Precision）：预测为正确的正例样本数/预测为正例的样本数
 * F值：Precision*Recall*2 / (Precision+Recall) (即F值为正确率和召回率的调和平均值)
+![](/Users/zjh/Desktop/截屏2019-12-25上午12.35.12.png)
